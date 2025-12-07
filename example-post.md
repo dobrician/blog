@@ -1,7 +1,7 @@
 ---
 title: "Welcome to My Technical Blog"
 description: "First post introducing this minimalist blog built with Astro and deployed on Cloudflare Pages"
-publishDate: 2025-12-07
+publishDate: 2025-12-06
 tags: ["meta", "web", "astro"]
 draft: false
 ---
