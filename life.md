@@ -1,6 +1,6 @@
 ---
 title: "The Protocol"
-description: "Life is not a series of random events to be endured; it is a system to be engineered. The difference between stagnation and growth is simply **agency**."
+description: "Life is not a series of random events to be endured; it is a system to be engineered. The difference between stagnation and growth is simply agency."
 publishDate: 2025-12-07
 tags: ["life", "protocols"]
 draft: false
